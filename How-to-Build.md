@@ -24,3 +24,5 @@ SET JAVA_OPTS="-d64"
 gradlew build
 pause
 ```
+
+Adapt for your needs when it comes to paths.
